@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>圣诞快乐 · Snow Post</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#174d43;background:#fff7e6;font:16px "Microsoft YaHei",sans-serif;--red:#ce3830}
+body:before,body:after{content:"";display:block;height:10px;background:repeating-linear-gradient(120deg,#cc3932 0 22px,transparent 22px 33px,#226354 33px 55px,transparent 55px 66px)}
+main{min-height:calc(100svh - 20px);display:flex;flex-direction:column;width:min(90%,1280px);margin:auto}
+header,footer{display:flex;align-items:center;justify-content:space-between;padding:26px 0;font:bold 13px Georgia;letter-spacing:2px}
+header b{font: bold italic 25px Georgia;letter-spacing:-1px}button{cursor:pointer;border:none;background:none;color:inherit;font:inherit;padding:0}
+#music{border:1.5px solid;border-radius:30px;padding:9px 16px;font:14px sans-serif}
+section{display:flex;align-items:center;justify-content:center;margin:auto;width:100%}
+article{width:48%;padding-left:3%}h1{font:bold italic min(10vw,141px)/.86 Georgia,"Times New Roman",serif;letter-spacing:-.075em;color:var(--red);margin:0 0 32px;transform:rotate(-5deg);transform-origin:left}
+h1 span{font-size:.81em;display:block}
+h2{font-size:clamp(24px,2.3vw,36px);letter-spacing:.15em;margin:0}
+p{line-height:2;letter-spacing:.05em;margin:10px 0 28px}
+#letter{background:var(--red);color:white;padding:15px 29px;border-radius:32px;font-weight:bold;box-shadow:0 4px #962820;transition:.2s}
+#letter:hover{transform:translateY(-3px)}#letter svg{vertical-align:middle;margin-right:10px}
+#ball{width:51%;position:relative}#ball>svg{width:100%;display:block;overflow:visible}
+#ball small{letter-spacing:2px;display:block;margin-top:4px}
+.shake{animation:shake .65s}@keyframes shake{25%,65%{transform:rotate(6deg)}45%,85%{transform:rotate(-5deg)}}
+footer{font-size:11px}footer i{color:var(--red);font-size:20px}
+dialog{background:#fff8e9;border:2px solid #c84136;border-radius:18px;padding:44px 24px 32px;text-align:center;color:inherit;width:min(90%,430px);box-shadow:0 12px 50px #17392b33}
+dialog::backdrop{background:#103d3866;backdrop-filter:blur(5px)}dialog button{position:absolute;right:16px;top:8px;font-size:28px}dialog h2{color:var(--red)}dialog em{font:bold italic 24px Georgia}
+@media(max-width:740px){section{flex-direction:column;text-align:center}article{display:contents}h1{font-size:17vw;transform-origin:center;margin:8px 0 14px}h1 span{display:inline;font-size:.66em}h1{font-size:12vw}#ball{order:1;width:min(91%,390px)}#letter{order:2;margin:20px auto}header,footer{padding:16px 0}p{font-size:14px;margin:4px 0}h2{font-size:21px}footer{font-size:9px}}
+</style>
+<main><header><b>❄ Snow Post</b><button id="music">♫　音乐关</button></header>
+<section><article><h1>Merry <span>Christmas!</span></h1><h2>圣诞快乐！</h2><p>愿你的冬天，有暖灯，有热可可，还有我。</p>
+<button id="letter"><svg width="24" height="20" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="1" y="2" width="22" height="16" rx="3"/><path d="M2 4L12 11 22 4"/></svg>拆开圣诞来信</button></article>
+<button id="ball" aria-label="摇一摇水晶球">
+<svg viewBox="0 0 560 550" aria-hidden="true">
+<defs>
+<clipPath id="glass"><circle cx="280" cy="245" r="217"/></clipPath>
+<path id="spark" d="M0 -21Q3 -3 15 0Q3 3 0 21Q-3 3 -15 0Q-3 -3 0 -21" fill="#efa928"/>
+<g id="pine"><path fill="#176355" d="M0 0L-31 62H-19L-46 112H-30L-57 160H57L30 112H46L19 62H31Z"/><path fill="ivory" d="M0 0L-20 40L-5 33L5 41L18 36Z M-19 62L-31 85L-6 73L10 82L28 79L19 62Z"/></g>
+</defs>
+<ellipse cx="280" cy="509" rx="207" ry="17" fill="#ecdcbf"/>
+<use href="#spark" x="58" y="79"/><use href="#spark" x="512" y="384"/><use href="#spark" x="471" y="46"/>
+<circle cx="280" cy="245" r="227" stroke="#22594e" stroke-width="4" fill="#fffef6"/>
+<g clip-path="url(#glass)">
+<rect width="560" height="480" fill="#94d4ce"/>
+<circle cx="391" cy="126" r="39" fill="#fff1ae"/>
+<path fill="#d5ece1" d="M0 265Q130 167 289 287Q440 180 560 240V480H0"/>
+<use href="#pine" x="135" y="164"/><use href="#pine" transform="translate(436 134) scale(1.22)"/>
+<use href="#pine" transform="translate(390 220) scale(.75)"/>
+<path fill="#fffcf2" d="M0 315Q125 280 266 347Q443 267 560 326V490H0"/>
+<ellipse cx="278" cy="404" rx="128" ry="13" fill="#c4dfd9"/>
+<g stroke="#74402d" stroke-width="8" fill="none" stroke-linecap="round"><path d="M210 315L136 256M157 273L154 247M155 272L129 274M352 321L417 267M396 285L397 258M400 281L425 281"/></g>
+<g fill="#fffdf5" stroke="#22594e" stroke-width="3.5">
+<path d="M280 233C168 233 124 413 280 413S392 233 280 233Z"/>
+<g transform="rotate(-10 280 210)">
+<ellipse cx="280" cy="208" rx="79" ry="69"/>
+<path fill="#d9362f" d="M205 165Q224 51 329 88Q379 102 371 156L344 143L351 172Z"/>
+<circle cx="370" cy="151" r="21"/>
+<rect x="195" y="146" width="168" height="35" rx="17"/>
+<path stroke="#e8deca" d="M218 155v15m17-15v15m17-15v15m17-15v15m17-15v15m17-15v15m17-15v15m17-15v15"/>
+<g fill="#233e35" stroke="none"><ellipse cx="242" cy="207" rx="5" ry="7"/><ellipse cx="304" cy="207" rx="5" ry="7"/></g>
+<path fill="#ff902d" stroke="#be5821" stroke-width="2" d="M277 213Q287 224 275 230L243 222Z"/>
+<path d="M261 240Q277 254 292 237" fill="none" stroke-linecap="round"/>
+<g fill="#ffae98" stroke="none"><ellipse cx="226" cy="225" rx="12" ry="7"/><ellipse cx="321" cy="225" rx="12" ry="7"/></g></g>
+<path fill="#d9362f" d="M310 274Q317 353 378 349L387 313Q354 320 342 266Z"/>
+<path stroke="#ffd696" stroke-width="8" d="M354 308l-14 28m32-22l-11 31"/>
+<path fill="#e63930" d="M219 251Q278 278 337 249Q357 250 349 277Q282 311 210 279Q201 260 219 251Z"/>
+</g>
+<g fill="#214f44"><circle cx="269" cy="317" r="7"/><circle cx="269" cy="352" r="7"/></g>
+<g id="snow" fill="white"/>
+<path d="M95 203A194 194 0 0 1 180 80M198 70l12-5" stroke="white" opacity=".69" stroke-linecap="round" stroke-width="12" fill="none"/>
+</g>
+<g stroke="#22594e" stroke-width="4"><path d="M141 435H419L447 488H113Z" fill="#b52d28"/><rect x="130" y="423" width="300" height="25" rx="12" fill="#eb5040"/><rect x="104" y="480" width="352" height="25" rx="12" fill="#eb5040"/></g>
+<text x="280" y="471" text-anchor="middle" fill="#ffe5a9" font-family="Georgia" font-size="19" letter-spacing="5">✦ 12 · 25 ✦</text>
+</svg><small>↝ 点一点，摇落一场雪</small></button></section>
+<footer>DECEMBER 25 <i>♥</i> SENT WITH LOVE</footer></main>
+<dialog><button aria-label="关闭" onclick="this.parentNode.close()">×</button><h2>给正在读信的你</h2><p>这一年，辛苦啦。<br>今晚把没做完的事先放一放，<br>暖暖手，吃一口喜欢的甜点。<br>愿你惦记的人，也在惦记着你。<br>圣诞快乐，明年也要常常见面呀！</p><em>With love ♥</em></dialog>
+<script>
+const $=s=>document.querySelector(s), globe=$('#ball svg'), reduced=matchMedia('(prefers-reduced-motion: reduce)').matches
+let burst=0,last=0
+const flakes=Array.from({length:164},(_,i)=>{
+let dot=document.createElementNS(globe.namespaceURI,'circle')
+$('#snow').append(dot)
+dot.setAttribute('r',1+Math.random()*2.7)
+return {dot,x:Math.random()*450+55,y:Math.random()*440,v:15+Math.random()*39,i}
+})
+function draw(t){
+let dt=Math.min(.05,(t-last)/1000);last=t
+let power=Math.max(0,(burst-t)/1800)
+for(let f of flakes){
+f.y=(f.y+dt*f.v*(1+power*10))%440
+f.dot.setAttribute('cy',f.y+25)
+f.dot.setAttribute('cx',f.x+(7+power*45)*Math.sin(t/800+f.i))
+f.dot.setAttribute('opacity',f.i<65?.85:power)
+}
+if(!reduced||power)requestAnimationFrame(draw)
+}
+draw(0)
+$('#ball').onclick=()=>{
+if(reduced&&burst<=performance.now())requestAnimationFrame(draw)
+burst=performance.now()+1800
+if(!reduced){globe.classList.remove('shake');void globe.getBoundingClientRect();globe.classList.add('shake')}
+}
+$('#letter').onclick=()=>$('dialog').showModal()
+let ac,timer,n=0
+const tune=[64,64,64,0,64,64,64,0,64,67,60,62,64,0,0,0,65,65,65,65,65,64,64,64,64,62,62,64,62,0,67,0]
+$('#music').onclick=async function(){
+if(timer){clearInterval(timer);timer=null;this.textContent='♫　音乐关';return}
+ac??=new AudioContext();await ac.resume()
+function note(){let k=tune[n++%tune.length];if(!k)return
+let o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime
+o.frequency.value=440*2**((k-69)/12);g.gain.setValueAtTime(.085,t);g.gain.exponentialRampToValueAtTime(.0001,t+.85)
+o.connect(g).connect(ac.destination);o.start();o.stop(t+.9)}
+note();timer=setInterval(note,285);this.textContent='♫　音乐开'
+}
+</script></html>
